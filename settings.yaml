@@ -1,0 +1,26 @@
+system: # 服务器自身相关
+  ip: # 本机监听 IP（空表示没填，后面会报错或给默认）
+  port: 8080 # 服务启动端口，浏览器访问 localhost:8080
+  env: dev # 运行环境，dev=开发、pro=生产，代码里可据此决定日志级别、错误页等
+
+log: # 日志相关
+  app: blogx_service # 日志里出现的应用名
+  dir: logs # 日志文件落盘目录，程序会把日志写进 logs/xxx.log
+
+db: # 数据库相关
+  user: root # 数据库账号
+  password: 123456
+  host: 127.0.0.1 # 数据库地址
+  port: 3306 # 数据库端口
+  db: blogx #要连接的具体库名
+  debug: false # 是否打印 SQL 语句，true 会输出每条 SQL 方便调试
+  source: mysql # 数据库类型
+
+db1: # 数据库相关
+  user: root # 数据库账号
+  password: 123456
+  host: 127.0.0.1 # 数据库地址
+  port: 3306 # 数据库端口
+  db: blogx #要连接的具体库名
+  debug: false # 是否打印 SQL 语句，true 会输出每条 SQL 方便调试
+  source: mysql # 数据库类型
